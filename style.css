@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    font-family: "Ubuntu", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+body{
+
+background-color: rgb(3, 0, 0);
+height: 100vh ;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.container{
+    background-image: 
+    linear-gradient(to right ,rgba(0, 0, 0, 0.329) 30%,rgba(96, 89, 89, 0.16)),url(pic2.jpg);
+
+    height: 640px;
+    width:  80%;
+    border-radius: 30px;
+    background-size: cover;
+background-position: center;
+
+}
+.container:hover{
+ background-image:  
+    linear-gradient(to right ,rgba(0, 0, 0, 0.11) 30%,rgba(96, 89, 89, 0.4)),url(pic2.jpg);
+
+
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+nav{
+
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+padding: 2px ;
+
+}
+.logo{
+text-transform: uppercase;
+font-size: 32px;
+font-weight: 700;
+letter-spacing: 3px;
+padding: 30px;
+}
+ul {
+ display: flex;
+ width: 60%;
+ list-style: none;
+ justify-content: space-evenly;
+
+
+}
+ul a{
+border-bottom: 2px solid transparent;
+
+}
+
+ul a:hover {
+    border-bottom-color: rgba(214, 149, 88, 0.84);
+    color: rgb(211, 167, 113);
+}
+
+
+
+
+.content{
+    
+    width: 60%;
+    margin-top: 40px;
+    padding: 30px;
+}
+.content h2{
+font-size: 80px;
+text-transform: uppercase;
+
+}
+.content p{
+  letter-spacing: 3px;
+  width: 300px;
+  padding: 20px 10px;
+
+
+}
+.content button{
+font-size: 30px;
+padding: 6px 10px;
+border-radius: 10px;
+border: 2px solid transparent;
+cursor: pointer;
+
+}
+.content button:hover{
+
+    background-color: transparent;
+    border-color: white;
+    color: white;
+}
